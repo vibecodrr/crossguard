@@ -6,11 +6,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: unzip -o CrossGuard-0.1.0.zip -d project
+      - run: sed -i 's/paper-api:26.3.build.+/paper-api:1.21.11-R0.1-SNAPSHOT/; s/JavaLanguageVersion.of(25)/JavaLanguageVersion.of(21)/' project/build.gradle.kts
+      - run: sed -i "s/api-version:.*/api-version:\ '1.21.11'/" project/src/main/resources/plugin.yml
       - uses: actions/setup-java@v4
-        with: {distribution: temurin, java-version: '25'}
+        with: {distribution: temurin, java-version: '21'}
       - uses: gradle/actions/setup-gradle@v4
         with: {gradle-version: '9.2.0'}
       - run: gradle jar coreTest
         working-directory: project
       - uses: actions/upload-artifact@v4
-        with: {name: CrossGuard, path: project/build/libs/*.jar}
+        with: {name: CrossGuard-1.21.11, path: project/build/libs/*.jar}
