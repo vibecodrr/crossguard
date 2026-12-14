@@ -2,8 +2,9 @@
 
 **Advanced Minecraft Java & Bedrock Crossplay AntiCheat.**
 
-**CrossGuard is a unified AntiCheat system designed to detect, investigate and prevent unfair gameplay across Minecraft Java and Bedrock Edition.
-**
+**CrossGuard is a unified AntiCheat system designed to detect, investigate and prevent unfair gameplay across Minecraft Java and Bedrock Edition.**
+
+
 ###  Compatibility
 
 ![Java](https://img.shields.io/badge/Java-Edition-orange?style=flat-square&logo=openjdk)
