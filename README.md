@@ -2,10 +2,14 @@
 
 **Advanced Minecraft Java & Bedrock Crossplay AntiCheat.**
 
-CrossGuard is a unified AntiCheat system designed to detect, investigate and prevent unfair gameplay across Minecraft Java and Bedrock Edition.
+**CrossGuard is a unified AntiCheat system designed to detect, investigate and prevent unfair gameplay across Minecraft Java and Bedrock Edition.
+**
+###  Compatibility
 
-Built with a focus on detection accuracy, performance and reliable moderation.
-
+![Java](https://img.shields.io/badge/Java-Edition-orange?style=flat-square&logo=openjdk)
+![Bedrock](https://img.shields.io/badge/Bedrock-Edition-green?style=flat-square)
+![GeyserMC](https://img.shields.io/badge/GeyserMC-Compatible-blue?style=flat-square)
+![Floodgate](https://img.shields.io/badge/Floodgate-Supported-lightgrey?style=flat-square)
 ###  Features
 
 - ⚔️ **Combat Detection** — KillAura, Reach, AimAssist, AutoClicker and more.
@@ -18,12 +22,7 @@ Built with a focus on detection accuracy, performance and reliable moderation.
 - 📋 **Detection History** — Detailed player records, evidence and suspicion scores.
 - 🔧 **Unified Moderation** — Manage flagged players through the `/sus` command.
 
-###  Compatibility
 
-![Java](https://img.shields.io/badge/Java-Edition-orange?style=flat-square&logo=openjdk)
-![Bedrock](https://img.shields.io/badge/Bedrock-Edition-green?style=flat-square)
-![GeyserMC](https://img.shields.io/badge/GeyserMC-Compatible-blue?style=flat-square)
-![Floodgate](https://img.shields.io/badge/Floodgate-Supported-lightgrey?style=flat-square)
 
 ### 🔐 Security & Moderation
 
