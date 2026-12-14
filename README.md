@@ -6,7 +6,7 @@ CrossGuard is a unified AntiCheat system designed to detect, investigate and pre
 
 Built with a focus on detection accuracy, performance and reliable moderation.
 
-### 🛡️ Features
+###  Features
 
 - ⚔️ **Combat Detection** — KillAura, Reach, AimAssist, AutoClicker and more.
 - 🏃 **Movement Detection** — Fly, Speed, NoFall, Spider, Phase and other movement exploits.
@@ -18,7 +18,7 @@ Built with a focus on detection accuracy, performance and reliable moderation.
 - 📋 **Detection History** — Detailed player records, evidence and suspicion scores.
 - 🔧 **Unified Moderation** — Manage flagged players through the `/sus` command.
 
-### 💻 Compatibility
+###  Compatibility
 
 ![Java](https://img.shields.io/badge/Java-Edition-orange?style=flat-square&logo=openjdk)
 ![Bedrock](https://img.shields.io/badge/Bedrock-Edition-green?style=flat-square)
