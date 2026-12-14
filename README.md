@@ -1,3 +1,5 @@
+You can find us [here](https://modrinth.com/plugin/crossguard) on modrinth!
+
 # 🛡️ CrossGuard
 
 **Advanced Minecraft Java & Bedrock Crossplay AntiCheat.**
