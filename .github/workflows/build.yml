@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o CrossGuard-0.3.0.zip -d project
+      - run: unzip -o CrossGuard-0.3.0.-v6.zip -d project
       - run: sed -i 's/paper-api:26.3.build.+/paper-api:1.21.11-R0.1-SNAPSHOT/; s/JavaLanguageVersion.of(25)/JavaLanguageVersion.of(21)/' project/build.gradle.kts
       - run: sed -i "s/api-version:.*/api-version:\ '1.21.11'/" project/src/main/resources/plugin.yml
       - uses: actions/setup-java@v4
